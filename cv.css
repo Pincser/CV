@@ -34,30 +34,42 @@ h2 {
   margin-bottom: 30px;
 }
 .skill {
-  margin-bottom: 20px;
+  padding: 16px;
+  margin: 16px 0;
+  font-family: Arial, sans-serif;
+  background-image: linear-gradient(to right, #d7d2cc 20%, #304352 100%);
 }
-.skill .skill-name {
+
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.skill-name {
+  color: #2c3e50;
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+.skill-value {
+  color: #16a085;
   font-weight: bold;
 }
 
 .progress-bar {
+  background-color: #eee;
+  border-radius: 5px;
+  overflow: hidden;
+  height: 20px;
+}
+
+.progress {
   height: 100%;
-  width: 0;
-  background: #35424a;
-  text-align: center;
-  color: #fff;
-  line-height: 25px;
-  transition: width 0.3s ease;
+  background: linear-gradient(45deg, #3498db, #2ecc71);
 }
-.slider-container {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-top: 10px;
-}
-input[type="range"] {
-  flex: 1;
-}
+
 footer {
   text-align: center;
   padding: 10px;
